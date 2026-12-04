@@ -8394,7 +8394,7 @@ const articulos = [
     "url": "https://es.mongabay.com/2016/07/el-misterioso-yaguarundi/"
   },
   {
-    "titulo": "Última actualización automática - Thu Dec  3 06:39:07 2026",
+    "titulo": "Última actualización automática - Fri Dec  4 07:42:45 2026",
     "imagen": "",
     "fecha": "",
     "url": "#"
