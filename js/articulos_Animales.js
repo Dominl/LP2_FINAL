@@ -1,5 +1,11 @@
 const articulos = [
   {
+    "titulo": "El monitoreo de una comunidad pesquera permite registrar por primera vez una raya de San Blas en el Caribe de Guatemala",
+    "imagen": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/12/03155255/Portada-raya-768x512.jpg",
+    "fecha": "Dec 04, 2026",
+    "url": "https://es.mongabay.com/2026/12/monitoreo-comunidad-pesquera-registrar-primera-vez-raya-san-blas-guatemala/"
+  },
+  {
     "titulo": "La rareza de toparse con un perro de monte: es 100 veces más probable ver un jaguar",
     "imagen": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/12/02214555/bush-dog-sharp-768x512.jpg",
     "fecha": "Dec 02, 2026",
@@ -8394,7 +8400,7 @@ const articulos = [
     "url": "https://es.mongabay.com/2016/07/el-misterioso-yaguarundi/"
   },
   {
-    "titulo": "Última actualización automática - Fri Dec  4 07:42:45 2026",
+    "titulo": "Última actualización automática - Fri Dec  4 20:35:15 2026",
     "imagen": "",
     "fecha": "",
     "url": "#"
