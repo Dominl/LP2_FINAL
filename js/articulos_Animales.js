@@ -1,9 +1,9 @@
 const articulos = [
   {
-    "titulo": "El monitoreo de una comunidad pesquera permite registrar por primera vez una raya de San Blas en el Caribe de Guatemala",
-    "imagen": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/12/03155255/Portada-raya-768x512.jpg",
+    "titulo": "Reportaje fotográfico | El pájaro brujo en Galápagos le está ganando la batalla a la expansión de la mosca vampiro y a la pérdida de su hábitat",
+    "imagen": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/07/31174705/%40MaraSpeece-01605-768x512.jpg",
     "fecha": "Dec 04, 2026",
-    "url": "https://es.mongabay.com/2026/12/monitoreo-comunidad-pesquera-registrar-primera-vez-raya-san-blas-guatemala/"
+    "url": "https://es.mongabay.com/custom-story/2026/12/reportaje-fotografico-pajaro-brujo-galapagos-ganando-batalla-expansion-mosca-vampiro-perdida-habitat/"
   },
   {
     "titulo": "La rareza de toparse con un perro de monte: es 100 veces más probable ver un jaguar",
@@ -8400,7 +8400,7 @@ const articulos = [
     "url": "https://es.mongabay.com/2016/07/el-misterioso-yaguarundi/"
   },
   {
-    "titulo": "Última actualización automática - Fri Dec  4 20:35:15 2026",
+    "titulo": "Última actualización automática - Sat Dec  5 06:46:19 2026",
     "imagen": "",
     "fecha": "",
     "url": "#"
