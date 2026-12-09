@@ -1,15 +1,21 @@
 const articulos = [
   {
+    "titulo": "Comunidades del golfo de México protegen más de 10 mil nidos de tortugas marinas",
+    "imagen": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/11/27142216/portada1-768x512.jpg",
+    "fecha": "Dec 09, 2026",
+    "url": "https://es.mongabay.com/2026/12/comunidades-golfo-mexico-protegen-miles-nidos-tortugas-marinas/"
+  },
+  {
+    "titulo": "Balance ambiental de Argentina 2026: alerta por boom minero y de hidrocarburos mientras bosques y glaciares quedan en el ojo de la tormenta",
+    "imagen": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/05/06144916/Movilizacion-ciudadana-del-8-de-abril-en-defensa-de-los-glaciares-Argentina-Foto-cortesia-Santiago-Pellegrini-768x512.jpg",
+    "fecha": "Dec 09, 2026",
+    "url": "https://es.mongabay.com/2026/12/balance-ambiental-argentina-2026-boom-minero-hidrocarburos-bosques-glaciares/"
+  },
+  {
     "titulo": "Colombia: lo que las aves nos enseñan sobre la recuperación del bosque seco tropical después de un incendio",
     "imagen": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/11/27183750/Los-colibries-son-polinizadores-fundamentales-para-el-bosque-Colombia-768x511.jpg",
     "fecha": "Dec 08, 2026",
     "url": "https://es.mongabay.com/2026/12/colombia-aves-recuperacion-bosque-seco-tropical-incendio/"
-  },
-  {
-    "titulo": "Comunidades del golfo de México protegen más de 10 mil nidos de tortugas marinas",
-    "imagen": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/11/27142216/portada1-768x512.jpg",
-    "fecha": "Dec 08, 2026",
-    "url": "https://es.mongabay.com/2026/12/comunidades-golfo-mexico-protegen-miles-nidos-tortugas-marinas/"
   },
   {
     "titulo": "De los nidos al mercado ilegal: así opera el tráfico de loros en Chiapas, México",
@@ -8418,7 +8424,7 @@ const articulos = [
     "url": "https://es.mongabay.com/2016/07/el-misterioso-yaguarundi/"
   },
   {
-    "titulo": "Última actualización automática - Wed Dec  9 03:30:27 2026",
+    "titulo": "Última actualización automática - Wed Dec  9 20:17:27 2026",
     "imagen": "",
     "fecha": "",
     "url": "#"
