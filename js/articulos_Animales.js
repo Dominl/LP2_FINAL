@@ -468,12 +468,6 @@ const articulos = [
     "url": "https://es.mongabay.com/short-article/2026/08/nueva-rana-descubierta-bosques-nublados-colombia-nombre-inspirado-crisis-climatica/"
   },
   {
-    "titulo": "Ineficiencia institucional convierte a Galápagos en nodo logístico del tráfico ilegal de especies y del crimen organizado",
-    "imagen": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/08/28151500/PORTADA-1-768x512.jpg",
-    "fecha": "Aug 28, 2026",
-    "url": "https://es.mongabay.com/2026/08/ineficiencia-institucional-galapagos-trafico-ilegal-especies-crimen-organizado/"
-  },
-  {
     "titulo": "El mono volador y los secretos de Amacayacu, en una región de Colombia con la mayor diversidad de primates del mundo | Reportaje fotográfico",
     "imagen": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2022/07/13194503/00-Pithecia-monachus-PAOLAGUALTEROS-768x512.jpg",
     "fecha": "Aug 28, 2026",
@@ -6679,7 +6673,7 @@ const articulos = [
   },
   {
     "titulo": "Quince años monitoreando primates en el parque Yasuní de Ecuador | Entrevista a Galo Zapata-Ríos",
-    "imagen": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2020/06/07033208/RCueva_Titi-rojiso-Pleuturocebus-discolor-768x512.jpg",
+    "imagen": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2020/06/07033208/RCueva_Titi-rojiso-Pleuturocebus-discolor-e1796859309973-768x512.jpg",
     "fecha": "Jun 10, 2020",
     "url": "https://es.mongabay.com/2020/06/conservacion-de-primates-en-ecuador-parque-yasuni/"
   },
@@ -8424,7 +8418,7 @@ const articulos = [
     "url": "https://es.mongabay.com/2016/07/el-misterioso-yaguarundi/"
   },
   {
-    "titulo": "Última actualización automática - Wed Dec  9 20:17:27 2026",
+    "titulo": "Última actualización automática - Thu Dec 10 13:42:55 2026",
     "imagen": "",
     "fecha": "",
     "url": "#"
