@@ -1,5 +1,17 @@
 const articulos = [
   {
+    "titulo": "Heridas por embarcaciones y artes de pesca: las cicatrices de las mantarrayas del Caribe mexicano revelan los límites de la protección marina",
+    "imagen": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/12/17204639/AD6I0988-manta-gigante-scaled-1-768x512.jpeg",
+    "fecha": "Dec 17, 2026",
+    "url": "https://es.mongabay.com/short-article/2026/12/mantarrayas-caribe-mexicano-heridas-pesca-embarcaciones-proteccion-marina/"
+  },
+  {
+    "titulo": "Los mejores reportajes ambientales de Argentina en 2026: de industrias extractivas que avanzan sin control a especies que se recuperan gracias a la ciencia y el trabajo comunitario",
+    "imagen": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2020/05/31180305/cabeza-de-ballena-768x512.jpg",
+    "fecha": "Dec 17, 2026",
+    "url": "https://es.mongabay.com/2026/12/mejores-reportajes-ambientales-argentina-2026-industrias-extractivas-especies-recuperan/"
+  },
+  {
     "titulo": "Un nuevo murciélago con cara de perro revela la extraordinaria biodiversidad del bosque de la Mata Atlántica",
     "imagen": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/12/16214919/IMG_9361_edit-768x512.jpg",
     "fecha": "Dec 16, 2026",
@@ -8478,7 +8490,7 @@ const articulos = [
     "url": "https://es.mongabay.com/2016/07/el-misterioso-yaguarundi/"
   },
   {
-    "titulo": "Última actualización automática - Thu Dec 17 12:42:40 2026",
+    "titulo": "Última actualización automática - Thu Dec 17 21:59:17 2026",
     "imagen": "",
     "fecha": "",
     "url": "#"
