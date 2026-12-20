@@ -144,7 +144,7 @@ const articulos = [
     "url": "https://es.mongabay.com/podcast/2026/11/licencia-ambiental-a-la-medida-en-isla-gorgona-la-estacion-de-guardacostas-en-un-parque-nacional-de-colombia-podcast/"
   },
   {
-    "titulo": "Última actualización automática - Sat Dec 19 20:59:34 2026",
+    "titulo": "Última actualización automática - Sun Dec 20 04:06:10 2026",
     "imagen": "",
     "fecha": "",
     "url": "#"
