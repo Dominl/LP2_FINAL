@@ -1,5 +1,11 @@
 const articulos = [
   {
+    "titulo": "Perezosos muertos en importaciones sin control, tiburones ballena afectados por el turismo, tortugas sin sitios para anidar y más: los animales que vimos en peligro en 2026",
+    "imagen": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/05/09233446/Captura-de-pantalla-2026-05-09-a-las-4.34.10-p.m-768x512.png",
+    "fecha": "Dec 21, 2026",
+    "url": "https://es.mongabay.com/2026/12/animales-en-peligro-latinoamerica-2026/"
+  },
+  {
     "titulo": "El yunco vence al conejo europeo, especie invasora que le había quitado su hogar en la isla Choros de Chile | Reportaje fotográfico",
     "imagen": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2019/02/01225747/yuncos-768x512.jpg",
     "fecha": "Dec 18, 2026",
@@ -442,6 +448,12 @@ const articulos = [
     "imagen": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/07/22140808/hidrocarburos-en-el-mar-argentino-Foto-Gobierno-de-Argentina-768x512.jpeg",
     "fecha": "Sep 24, 2026",
     "url": "https://es.mongabay.com/2026/09/malvinas-argentinos-advierten-impactos-ambientales-proyecto-petrolero-sea-lion-autorizado-reino-unido/"
+  },
+  {
+    "titulo": "Proyecto de parque acuático más grande de Latinoamérica amenaza al jaguar y las tortugas marinas en México",
+    "imagen": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/09/15165025/Jaguar-3-768x512.jpg",
+    "fecha": "Sep 23, 2026",
+    "url": "https://es.mongabay.com/2026/09/mexico-proyecto-parque-acuatico-amenaza-jaguar-tortugas-marinas/"
   },
   {
     "titulo": "El rugido del mar: bioacústica comunitaria para entender cómo el cambio climático afecta al pez mero del Caribe en México",
@@ -1000,6 +1012,12 @@ const articulos = [
     "imagen": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/04/29175529/3.-Atelocynus-microtis-Guido-AyalaMariga-Viscarra-Camera-Traps-WCS-Bolivia-2-768x512.jpg",
     "fecha": "May 06, 2026",
     "url": "https://es.mongabay.com/2026/05/bolivia-reunen-por-primera-vez-mas-de-4-mil-fotos-del-perro-fantasma-el-canido-mas-huidizo-de-la-amazonia-estudio/"
+  },
+  {
+    "titulo": "Marsopa espinosa en Perú: pesca incidental amenaza a esta especie en la costa norte de La Libertad",
+    "imagen": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/04/29123525/marsopa-espinosa-3-768x512.jpg",
+    "fecha": "May 05, 2026",
+    "url": "https://es.mongabay.com/2026/05/marsopa-espinosa-en-peru-pesca-incidental-amenaza-a-esta-especie-en-la-costa-norte-de-la-libertad/"
   },
   {
     "titulo": "El fraude que hace pasar tiburones por peces espada, corvinas y tollos en mercados de Sudamérica",
@@ -8502,7 +8520,7 @@ const articulos = [
     "url": "https://es.mongabay.com/2016/07/el-misterioso-yaguarundi/"
   },
   {
-    "titulo": "Última actualización automática - Mon Dec 21 14:39:54 2026",
+    "titulo": "Última actualización automática - Tue Dec 22 00:16:38 2026",
     "imagen": "",
     "fecha": "",
     "url": "#"
