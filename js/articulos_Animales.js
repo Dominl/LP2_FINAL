@@ -1,5 +1,11 @@
 const articulos = [
   {
+    "titulo": "Los jaguares no son tan solitarios como se creía: se juntan para acicalarse, jugar y cazar en el Pantanal, revela estudio",
+    "imagen": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/12/24144939/Unrelated-males-grooming-2-1800x1012-1-768x512.jpg",
+    "fecha": "Dec 24, 2026",
+    "url": "https://es.mongabay.com/short-article/2026/12/jaguares-pantanal-comportamiento-social-estudio/"
+  },
+  {
     "titulo": "Perezosos muertos en importaciones sin control, tiburones ballena afectados por el turismo, tortugas sin sitios para anidar y más: los animales que vimos en peligro en 2026",
     "imagen": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/05/09233446/Captura-de-pantalla-2026-05-09-a-las-4.34.10-p.m-768x512.png",
     "fecha": "Dec 22, 2026",
@@ -8520,7 +8526,7 @@ const articulos = [
     "url": "https://es.mongabay.com/2016/07/el-misterioso-yaguarundi/"
   },
   {
-    "titulo": "Última actualización automática - Thu Dec 24 13:34:46 2026",
+    "titulo": "Última actualización automática - Thu Dec 24 22:41:33 2026",
     "imagen": "",
     "fecha": "",
     "url": "#"
