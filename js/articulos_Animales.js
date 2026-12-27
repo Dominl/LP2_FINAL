@@ -2,7 +2,7 @@ const articulos = [
   {
     "titulo": "Un felino confundido con un gato doméstico, una «serpiente ciega» y una rana venenosa: seis especies descubiertas en Latinoamérica en 2026",
     "imagen": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/09/18233516/DSC04307-768x512.jpg",
-    "fecha": "Dec 26, 2026",
+    "fecha": "Dec 27, 2026",
     "url": "https://es.mongabay.com/2026/12/seis-nuevas-especies-descubiertas-latinoamerica-2026/"
   },
   {
@@ -144,7 +144,7 @@ const articulos = [
     "url": "https://es.mongabay.com/custom-story/2026/11/reportaje-fotografico-perro-fantasma-bolivia-zorro-enano-mexico-misteriosos-canidos-ciencia-busca-conocer/"
   },
   {
-    "titulo": "Última actualización automática - Sun Dec 27 12:50:35 2026",
+    "titulo": "Última actualización automática - Sun Dec 27 21:57:54 2026",
     "imagen": "",
     "fecha": "",
     "url": "#"
