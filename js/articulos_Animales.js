@@ -144,7 +144,7 @@ const articulos = [
     "url": "https://es.mongabay.com/custom-story/2026/11/reportaje-fotografico-perro-fantasma-bolivia-zorro-enano-mexico-misteriosos-canidos-ciencia-busca-conocer/"
   },
   {
-    "titulo": "Última actualización automática - Sat Dec 26 21:31:04 2026",
+    "titulo": "Última actualización automática - Sun Dec 27 04:51:26 2026",
     "imagen": "",
     "fecha": "",
     "url": "#"
