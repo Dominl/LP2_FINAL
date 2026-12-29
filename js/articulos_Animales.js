@@ -1,5 +1,11 @@
 const articulos = [
   {
+    "titulo": "Panamá: así fue el operativo en el que se incautaron 9725 aletas de tiburón y 35 kilos de pepinos de mar",
+    "imagen": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/12/28153940/aletas-tiburon-by-Minambiente-768x512-1.jpg",
+    "fecha": "Dec 28, 2026",
+    "url": "https://es.mongabay.com/2026/12/panama-operativo-incautaron-aletas-tiburon-pepinos-de-mar/"
+  },
+  {
     "titulo": "Un felino confundido con un gato doméstico, una «serpiente ciega» y una rana venenosa: seis especies descubiertas en Latinoamérica en 2026",
     "imagen": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/09/18233516/DSC04307-768x512.jpg",
     "fecha": "Dec 27, 2026",
@@ -138,13 +144,7 @@ const articulos = [
     "url": "https://es.mongabay.com/short-article/2026/12/rareza-toparse-perro-monte-100-veces-mas-probable-ver-jaguar/"
   },
   {
-    "titulo": "Reportaje fotográfico | El perro fantasma de Bolivia y el zorro enano de México: dos misteriosos cánidos que la ciencia busca conocer mejor",
-    "imagen": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/06/26190233/fox7slide-1-768x512.png",
-    "fecha": "Nov 27, 2026",
-    "url": "https://es.mongabay.com/custom-story/2026/11/reportaje-fotografico-perro-fantasma-bolivia-zorro-enano-mexico-misteriosos-canidos-ciencia-busca-conocer/"
-  },
-  {
-    "titulo": "Última actualización automática - Mon Dec 28 15:51:16 2026",
+    "titulo": "Última actualización automática - Tue Dec 29 01:35:29 2026",
     "imagen": "",
     "fecha": "",
     "url": "#"
