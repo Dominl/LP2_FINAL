@@ -144,7 +144,7 @@ const articulos = [
     "url": "https://es.mongabay.com/short-article/2026/12/rareza-toparse-perro-monte-100-veces-mas-probable-ver-jaguar/"
   },
   {
-    "titulo": "Última actualización automática - Tue Dec 29 23:14:16 2026",
+    "titulo": "Última actualización automática - Wed Dec 30 05:29:56 2026",
     "imagen": "",
     "fecha": "",
     "url": "#"
