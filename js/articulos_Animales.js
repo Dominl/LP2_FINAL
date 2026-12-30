@@ -1,5 +1,11 @@
 const articulos = [
   {
+    "titulo": "Orcas que devoran tiburones y pingüinos que recorren miles de kilómetros: seis sorprendentes hallazgos sobre fauna en 2026",
+    "imagen": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/01/28201141/00-Orcas_hunting_white_sharks_VI_Photo_by_Marco_Villegas-768x512.jpg",
+    "fecha": "Dec 30, 2026",
+    "url": "https://es.mongabay.com/2026/12/orcas-devoran-tiburones-pinguinos-recorren-miles-kilometros-seis-sorprendentes-hallazgos-fauna-2026/"
+  },
+  {
     "titulo": "Panamá: así fue el operativo en el que se incautaron 9725 aletas de tiburón y 35 kilos de pepinos de mar",
     "imagen": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/12/28153940/aletas-tiburon-by-Minambiente-768x512-1.jpg",
     "fecha": "Dec 28, 2026",
@@ -138,13 +144,7 @@ const articulos = [
     "url": "https://es.mongabay.com/2026/12/monitoreo-comunidad-pesquera-registrar-primera-vez-raya-san-blas-guatemala/"
   },
   {
-    "titulo": "La rareza de toparse con un perro de monte: es 100 veces más probable ver un jaguar",
-    "imagen": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/12/02214555/bush-dog-sharp-768x512.jpg",
-    "fecha": "Dec 02, 2026",
-    "url": "https://es.mongabay.com/short-article/2026/12/rareza-toparse-perro-monte-100-veces-mas-probable-ver-jaguar/"
-  },
-  {
-    "titulo": "Última actualización automática - Wed Dec 30 13:50:41 2026",
+    "titulo": "Última actualización automática - Wed Dec 30 23:23:21 2026",
     "imagen": "",
     "fecha": "",
     "url": "#"
